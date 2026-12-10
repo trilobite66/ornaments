@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oddments.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="grain" aria-hidden="true"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .55 0"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+
+<section id="splash" hidden>
+  <header class="bar"><a class="logo">Oddments.</a><span class="mono">Independent art journal / Vol. 01</span></header>
+  <div class="splash-main">
+    <div>
+      <p class="mono kick">01 / A personal website</p>
+      <h1>Things I <em>keep close.</em></h1>
+      <p class="lede">A small corner of the internet for things I love and things I don't want to forget.</p>
+      <button id="enter" class="btn">Enter my world</button>
+    </div>
+    <div class="hero-art" id="heroArt"></div>
+  </div>
+  <footer class="bar mono"><span>A collection in progress</span><span id="count"></span></footer>
+</section>
+
+<div id="site" hidden>
+  <header class="top">
+    <a href="#/" class="logo">Oddments.</a>
+    <a href="#/" class="mono">The pinboard</a>
+    <nav id="nav"></nav>
+  </header>
+  <main id="view"></main>
+  <footer class="foot"><em>Until the next find.</em><a href="#" id="back" class="mono">Back to entrance</a></footer>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

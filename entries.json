@@ -1,0 +1,69 @@
+[
+ {
+  "slug": "art-color-as-a-language",
+  "category": "art",
+  "title": "Color as a language",
+  "date": "2026-12-01",
+  "meta": "Color study",
+  "desc": "A little study in colors that shouldn't work together, but do.",
+  "tone": "pink",
+  "body": "Write about it here. **Bold**, *italic* and [links](https://example.com) work."
+ },
+ {
+  "slug": "music-blue-hour",
+  "category": "music",
+  "title": "Music for the blue hour",
+  "date": "2026-11-20",
+  "meta": "Listening note",
+  "desc": "A few records for when the sky is the color of a bruise.",
+  "tone": "blue",
+  "body": "Tracks, thoughts, whatever you like."
+ },
+ {
+  "slug": "film-perfect-days",
+  "category": "film",
+  "title": "The quiet of Perfect Days",
+  "date": "2026-11-10",
+  "meta": "Film, 2023",
+  "desc": "A film that makes ordinary routines feel worth noticing.",
+  "tone": "grey",
+  "body": "Your notes on the film."
+ },
+ {
+  "slug": "books-field-guide",
+  "category": "books",
+  "title": "A field guide to getting lost",
+  "date": "2026-10-30",
+  "meta": "Rebecca Solnit",
+  "desc": "Margin notes on a book and the gift of losing your way.",
+  "tone": "pink",
+  "body": "Your notes on the book."
+ },
+ {
+  "slug": "photos-five-twelve",
+  "category": "photos",
+  "title": "The last square of sun",
+  "date": "2026-10-15",
+  "meta": "Album 01",
+  "desc": "Late afternoon light around the house.",
+  "tone": "blue",
+  "album": "The light at 5:12",
+  "body": "Add your own photo to /images and add a line like `image: images/yourphoto.jpg` in the header."
+ },
+ {
+  "slug": "thoughts-keeping-things",
+  "category": "thoughts",
+  "title": "On keeping things",
+  "date": "2026-10-01",
+  "meta": "14 Oct 2026",
+  "desc": "Why I still save ticket stubs, receipts, and other useless paper.",
+  "tone": "grey",
+  "body": "The back of a receipt can be a map of a day.\n\nSecond paragraph here."
+ },
+ {
+  "slug": "about-about",
+  "category": "about",
+  "title": "About me",
+  "body": "Hi, I'm the person behind Oddments. I made this place for the things I kept saving in browser tabs, notebooks, and camera rolls.\n\nWrite your own introduction here."
+ }
+]
