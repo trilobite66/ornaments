@@ -1,2 +1,2 @@
 // Fill these in after creating a free Supabase project (see README). Leave empty to hide the counter.
-window.CONFIG = { supabaseUrl: "", supabaseKey: "" };
+window.CONFIG = { supabaseUrl: "https://rukejachefzawzfjrctu.supabase.co/rest/v1/", supabaseKey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ1a2VqYWNoZWZ6YXd6ZmpyY3R1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4ODU0OTEsImV4cCI6MjExMjQ2MTQ5MX0.mGk2N2RbPB51MBYVglV1FbIZ1dpSHWynQQpcGc2eGVA" };
