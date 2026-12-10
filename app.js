@@ -48,6 +48,9 @@ function render(){
     view.innerHTML = head('A cabinet of <em>curiosities.</em>','Art, records, films, books and little pieces of life. Collected slowly, in no particular order.')
       + `<h3 class="sec">The pinboard</h3><div class="grid">${ENTRIES.filter(e=>!['about','thoughts'].includes(e.category)).slice(0,6).map(e=>card(e)).join('')}</div>`;
   }
+  const key = a==='entry' ? 'entry/'+b : (CATS[a] ? a : 'home');
+  view.insertAdjacentHTML('beforeend', `<section class="comments" id="comments" data-key="${esc(key)}"></section>`);
+  loadComments(key);
 }
 
 async function bump(){
@@ -63,8 +66,8 @@ async function peek(){
   if (!u || !k) return null;
   try{ const r = await fetch(`${u}/rest/v1/counter?id=eq.1&select=n`,{headers:{apikey:k,Authorization:'Bearer '+k}}); return (await r.json())[0]?.n ?? null; }catch{ return null; }
 }
-const showSite = () => { $('#splash').hidden = true; $('#site').hidden = false; render(); };
-const showSplash = () => { $('#site').hidden = true; $('#splash').hidden = false; };
+const showSite = () => { document.body.classList.remove('dark'); $('#splash').hidden = true; $('#site').hidden = false; render(); };
+const showSplash = () => { document.body.classList.add('dark'); $('#site').hidden = true; $('#splash').hidden = false; };
 
 (async function init(){
   $('#heroArt').innerHTML = FLOWER;
@@ -80,3 +83,37 @@ const showSplash = () => { $('#site').hidden = true; $('#splash').hidden = false
   if (n !== null) $('#count').textContent = `Entries so far: ${n}`;
   sessionStorage.entered ? showSite() : showSplash();
 })();
+
+/* ---------- comments (Supabase table "comments") ---------- */
+let COMMENTS = [];
+const API = () => { const {supabaseUrl:u, supabaseKey:k} = window.CONFIG; return u && k ? {u, h:{apikey:k, Authorization:'Bearer '+k, 'Content-Type':'application/json'}} : null; };
+const cform = (parent) => `<form class="cform" data-parent="${parent||''}"><input name="name" placeholder="Your name" maxlength="40" required value="${esc(localStorage.cname||'')}"><textarea name="body" placeholder="${parent?'Write a reply':'Leave a comment'}" maxlength="1000" required></textarea><input class="hp" name="site" tabindex="-1" autocomplete="off"><button class="btn">${parent?'Post reply':'Post comment'}</button><span class="cmsg"></span></form>`;
+const when = d => new Date(d).toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'});
+function tree(parent){
+  return COMMENTS.filter(c => (c.parent_id||null) === parent).map(c => `<div class="cm" id="c-${c.id}"><p class="mono">${esc(c.name)} / ${when(c.created_at)}</p><p>${esc(c.body)}</p><button class="reply" data-id="${c.id}">Reply</button><div class="slot"></div><div class="kids">${tree(c.id)}</div></div>`).join('');
+}
+async function loadComments(key){
+  const api = API(), box = $('#comments');
+  if (!api || !box) { if (box) box.remove(); return; }
+  box.innerHTML = '<h3 class="sec">Comments</h3><div id="thread"></div>' + cform(null);
+  try { const r = await fetch(`${api.u}/rest/v1/comments?page=eq.${encodeURIComponent(key)}&select=*&order=created_at.asc`, {headers:api.h}); COMMENTS = r.ok ? await r.json() : []; } catch { COMMENTS = []; }
+  if ($('#comments')?.dataset.key !== key) return; // user navigated away
+  $('#thread').innerHTML = tree(null) || '<p class="mono">No comments yet. Be the first.</p>';
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.reply'); if (!b) return;
+  const slot = b.nextElementSibling;
+  slot.innerHTML = slot.innerHTML ? '' : cform(b.dataset.id);
+});
+document.addEventListener('submit', async e => {
+  const f = e.target.closest('.cform'); if (!f) return;
+  e.preventDefault();
+  const api = API(), msg = f.querySelector('.cmsg'), key = $('#comments').dataset.key;
+  if (!api || f.site.value) return; // honeypot
+  localStorage.cname = f.name.value.trim();
+  msg.textContent = 'Posting...';
+  const r = await fetch(`${api.u}/rest/v1/comments`, {method:'POST', headers:{...api.h, Prefer:'return=minimal'},
+    body: JSON.stringify({page:key, parent_id:f.dataset.parent||null, name:f.name.value.trim(), body:f.body.value.trim()})});
+  if (!r.ok) { msg.textContent = 'Could not post. Try again in a moment.'; return; }
+  loadComments(key);
+});

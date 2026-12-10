@@ -37,3 +37,24 @@ grant execute on function bump_entries() to anon;
 ```
 2. Copy the Project URL and `anon` public key into `config.js`.
 The anon key is safe to publish; visitors can only read the count or add 1 via the function. It counts once per browser session.
+
+## Comments (same Supabase project)
+Every page has a comment thread, and every comment can be replied to. Run this in the SQL Editor:
+```sql
+create table comments (
+  id uuid primary key default gen_random_uuid(),
+  page text not null check (char_length(page) <= 120),
+  parent_id uuid references comments(id) on delete cascade,
+  name text not null check (char_length(name) between 1 and 40),
+  body text not null check (char_length(body) between 1 and 1000),
+  created_at timestamptz not null default now()
+);
+create index on comments (page, created_at);
+alter table comments enable row level security;
+create policy "read comments" on comments for select using (true);
+create policy "post comments" on comments for insert with check (true);
+grant select, insert on comments to anon;
+```
+- `page` is `home`, a section like `art`, or `entry/<slug>`.
+- **Moderation:** Supabase dashboard, Table Editor, `comments`. Delete a row (its replies go with it).
+- Comments are plain text (HTML is escaped). A hidden honeypot field blocks simple bots. For heavier spam, add Cloudflare Turnstile later.
