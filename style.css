@@ -71,3 +71,5 @@ body.dark .grain{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http:
 .cm .reply{background:none;border:0;font:.68rem var(--mono);color:var(--tomato);cursor:pointer;padding:0}
 .kids{margin-left:1.2rem;padding-left:1rem;border-left:2px solid var(--sky)}
 .cmsg{font:.7rem var(--mono);color:var(--tomato)}
+article p,article li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
+article blockquote{text-align:left;hyphens:none}
