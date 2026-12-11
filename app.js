@@ -19,7 +19,15 @@ function md(src){
     .replace(/!\[([^\]]*)\]\(([^)]+)\)/g,'<img alt="$1" src="$2">')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g,'<a href="$2">$1</a>')
     .replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
-  return src.split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${inline(p.trim())}</p>`).join('');
+  return src.split(/\n\s*\n/).filter(Boolean).map(b=>{
+    b = b.trim();
+    // a trailing \ or two trailing spaces are just line-break markers
+    const lines = b.split('\n').map(l => l.replace(/\\\s*$/,'').replace(/ {2,}$/,''));
+    if (lines.every(l=>l.startsWith('>'))) return `<blockquote>${lines.map(l=>inline(l.replace(/^>\s?/,''))).join('<br>')}</blockquote>`;
+    if (lines.every(l=>/^[-*] /.test(l))) return `<ul>${lines.map(l=>`<li>${inline(l.slice(2))}</li>`).join('')}</ul>`;
+    if (/^#{1,3} /.test(b)) return `<h3>${inline(b.replace(/^#{1,3} /,''))}</h3>`;
+    return `<p>${lines.map(inline).join('<br>')}</p>`;
+  }).join('');
 }
 const art = e => `<div class="art ${e.tone||'pink'}">${e.image?`<img src="${esc(e.image)}" alt="${esc(e.title)}" loading="lazy">`:SHAPE}</div>`;
 const card = (e,f) => `<a class="card ${f?'feature':''}" href="#/entry/${e.slug}">${art(e)}
