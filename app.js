@@ -78,7 +78,7 @@ const showSite = () => { document.body.classList.remove('dark'); $('#splash').hi
 const showSplash = () => { document.body.classList.add('dark'); $('#site').hidden = true; $('#splash').hidden = false; };
 
 (async function init(){
-  $('#heroArt').innerHTML = FLOWER;
+  $('#heroArt').innerHTML = '<img src="images/splash.jpg" alt="">';
   try { ENTRIES = await (await fetch('entries.json')).json(); } catch { ENTRIES = []; }
   window.addEventListener('hashchange', render);
   $('#enter').onclick = async () => {

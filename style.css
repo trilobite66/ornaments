@@ -1,3 +1,4 @@
+
 :root{--sky:#30BCED;--graphite:#303036;--ghost:#FFFAFF;--tomato:#FC5130;--black:#050401;
 --pink:#FFD6CC;--blue:#BFE9F8;--grey:#E4E2E6;--serif:'Bodoni Moda',serif;--mono:'JetBrains Mono',monospace;--sans:'Inter',sans-serif}
 *{box-sizing:border-box;margin:0}
@@ -56,7 +57,7 @@ article a{color:var(--tomato);text-decoration:underline}
 
 /* grain: strong dark speckle on light pages, light speckle on the black splash */
 .grain{position:fixed;inset:0;pointer-events:none;z-index:99;opacity: 0.07;;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2.2 0 0 0 -.75'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-body.dark .grain{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2.2 0 0 0 -.75'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity: 0.3;}
+body.dark .grain{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 2.2 0 0 0 -.75'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");opacity: 0.1;}
 /* comments */
 .comments{max-width:68ch;margin-top:4rem;border-top:1px solid #05040133;padding-top:1rem}
 .comments .sec{margin-top:1rem}
@@ -73,3 +74,9 @@ body.dark .grain{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http:
 .cmsg{font:.7rem var(--mono);color:var(--tomato)}
 article p,article li{text-align:justify;text-justify:inter-word;hyphens:auto;-webkit-hyphens:auto}
 article blockquote{text-align:left;hyphens:none}
+.hero-art{overflow:hidden}
+.hero-art img{width:100%;height:100%;object-fit:cover;display:block}
+h1,.head h2,article h2,article h3,.logo{font-weight:500;font-optical-sizing:none}
+article h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}
+.hero-art{aspect-ratio:auto;background:none;display:block}
+.hero-art img{width:100%;height:auto;max-height:75vh;object-fit:contain;display:block;margin-left:auto}

@@ -1,6 +1,6 @@
 ---
 title: Luv Sic Hexalogy - Nujabes Ft. Shing02
-date: 2026-11-20
+date: 2026-12-10
 meta: Listening note
 desc: Lofi bliss when you're feeling hopeless of love and a bit asian too.
 tone: blue
