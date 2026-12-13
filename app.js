@@ -1,5 +1,5 @@
 const CATS = {
-  art:{t:'Art',b:'Color, form, and other things worth looking at twice.'},
+  people:{t:'People',b:'Faces, friends, and the people worth remembering.'},
   music:{t:'Music',b:'Records for particular hours, rooms, and moods.'},
   film:{t:'Film',b:'Films I kept thinking about long after the credits.'},
   books:{t:'Books',b:'Underlined passages, dog-eared pages, and books I\'d lend you.'},
@@ -78,7 +78,7 @@ const showSite = () => { document.body.classList.remove('dark'); $('#splash').hi
 const showSplash = () => { document.body.classList.add('dark'); $('#site').hidden = true; $('#splash').hidden = false; };
 
 (async function init(){
-  $('#heroArt').innerHTML = '<img src="images/splash.jpg" alt="">';
+  $('#heroArt').innerHTML = '<img src="images/splash.png" alt="">';
   try { ENTRIES = await (await fetch('entries.json')).json(); } catch { ENTRIES = []; }
   window.addEventListener('hashchange', render);
   $('#enter').onclick = async () => {
