@@ -6,7 +6,7 @@ desc: Not for beginners
 tone: pink
 image: images/kafka.jpg
 ---
-If I had to sum it up in one word, it’s a complete mindfuck. I reaad it hema hema so don't remember about it amchi. You go into it thinking it’s a straightforward story about a 15 year old kid running away from home to escape an Oedipal prophecy, and an old man who can talk to cats. Simple enough, mena? Wrong. Before you know it, it’s raining fish and leeches from the sky, Colonel Sanders is acting as a metaphysical pimp, and time itself completely stops making sense lol yk.
+If I had to sum it up in one word, it’s a complete mindfuck. I read it hema hema so don't remember about it amchi. You go into it thinking it’s a straightforward story about a 15 year old kid running away from home to escape an Oedipal prophecy, and an old man who can talk to cats. Simple enough, mena? Wrong. Before you know it, it’s raining fish and leeches from the sky, Colonel Sanders is acting as a metaphysical pimp, and time itself completely stops making sense lol yk.
 
 Murakami blurs the line between what’s actually happening and what’s just a projection of the characters' subconscious. You find yourself constantly questioning what’s real and what’s fake. Did that character actually commit a crime across the country, or did they do it in a dream? The vibe is so hypnotic. You stop trying to solve the plot like a puzzle and just let the weirdness wash over you. It’s bizarre, occasionally uncomfortable, deeply lonely, and completely unforgettable.
 
