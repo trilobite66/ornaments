@@ -2,7 +2,7 @@
 title: Ran (1985)
 date: 2026-12-14
 meta: Kurosawa, Akira
-desc: A film that makes ordinary routines feel worth noticing.
+desc: King Lear in feudal Japan
 image: images/ran.jpg
 tone: grey
 ---
