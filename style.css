@@ -80,3 +80,10 @@ h1,.head h2,article h2,article h3,.logo{font-weight:500;font-optical-sizing:none
 article h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}
 .hero-art{aspect-ratio:auto;background:none;display:block}
 .hero-art img{width:100%;height:auto;max-height:75vh;object-fit:contain;display:block;margin-left:auto}
+.ticker{background:var(--tomato);color:var(--ghost);overflow:hidden;white-space:nowrap;height:2rem;display:flex;align-items:center;font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.track{display:flex;width:max-content;animation:slide 40s linear infinite}
+.track span{white-space:pre}
+.ticker:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}}
+#splash{min-height:calc(100vh - 2rem)}

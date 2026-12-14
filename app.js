@@ -10,6 +10,8 @@ const CATS = {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ENTRIES = [];
+const TICKER = "Born to die";
+const TICKER_SEP = "   ///   ";
 
 const FLOWER = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#050401"/><g fill="#FC5130">${[0,45,90,135].map(a=>`<ellipse cx="100" cy="100" rx="14" ry="48" transform="rotate(${a} 100 100)"/>`).join('')}</g><circle cx="100" cy="100" r="9" fill="#FFFAFF"/></svg>`;
 const SHAPE = `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="#050401"/><circle cx="62" cy="38" r="12" fill="#FC5130"/></svg>`;
@@ -54,7 +56,7 @@ function render(){
     view.innerHTML = head(CATS[a].t, CATS[a].b) + (body || '<p>Nothing here yet. Add a file to entries/'+a+'.</p>');
   } else {
     view.innerHTML = head('A cabinet of <em>curiosities.</em>','Art, records, films, books and little pieces of life. Collected slowly, in no particular order.')
-      + `<h3 class="sec">The pinboard</h3><div class="grid">${ENTRIES.filter(e=>!['about','thoughts'].includes(e.category)).slice(0,6).map(e=>card(e)).join('')}</div>`;
+      + `<h3 class="sec">The pinboard</h3><div class="grid">${ENTRIES.filter(e=>e.category!=='about').slice(0,6).map(e=>card(e)).join('')}</div>`;
   }
   const key = a==='entry' ? 'entry/'+b : (CATS[a] ? a : 'home');
   view.insertAdjacentHTML('beforeend', `<section class="comments" id="comments" data-key="${esc(key)}"></section>`);
@@ -79,6 +81,8 @@ const showSplash = () => { document.body.classList.add('dark'); $('#site').hidde
 
 (async function init(){
   $('#heroArt').innerHTML = '<img src="images/splash.png" alt="">';
+  const half = `<span>${esc(TICKER)}${TICKER_SEP}</span>`.repeat(8);
+  $('#track').innerHTML = half + half;
   try { ENTRIES = await (await fetch('entries.json')).json(); } catch { ENTRIES = []; }
   window.addEventListener('hashchange', render);
   $('#enter').onclick = async () => {
