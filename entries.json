@@ -51,7 +51,7 @@
   "desc": "Late afternoon light around the house.",
   "tone": "blue",
   "album": "The light at 5:12",
-  "body": "Add your own photo to /images and add a line like `image: images/yourphoto.jpg` in the header."
+  "body": ""
  },
  {
   "slug": "thoughts-keeping-things",
@@ -61,7 +61,7 @@
   "meta": "14 Oct 2026",
   "desc": "Why I still save ticket stubs, receipts, and other useless paper.",
   "tone": "grey",
-  "body": "The back of a receipt can be a map of a day.\n\nSecond paragraph here."
+  "body": "The back of a receipt can be a map of a day."
  },
  {
   "slug": "about-about",
