@@ -1,7 +1,7 @@
 ---
 title: My romance with "Maybe Later"
 date: 2026-12-14
-meta: A still from the 1991 film Ostkreuz.
+meta: A still from the film Ostkreuz.
 desc: A brief history of me and lady commitment
 tone: grey
 image: images/maybelater.jpg
