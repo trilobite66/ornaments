@@ -87,3 +87,17 @@ article h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1}
 @keyframes slide{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.track{animation:none}}
 #splash{min-height:calc(100vh - 2rem)}
+
+@media (max-width:760px){
+  /* splash header */
+  #splash header.bar{flex-direction:column;align-items:flex-start;gap:.5rem;padding-top:1rem;padding-bottom:1rem}
+  #splash header.bar .mono{font-size:.62rem;letter-spacing:.06em}
+
+  /* splash footer */
+  #splash footer.bar{flex-direction:column;align-items:flex-start;gap:.35rem;padding-top:1rem;padding-bottom:1.2rem}
+  #splash footer.bar span{font-size:.62rem;letter-spacing:.06em}
+
+  /* main footer */
+  .foot{flex-direction:column;align-items:flex-start;gap:.8rem;padding-top:1.6rem;padding-bottom:1.8rem}
+  .foot em{font-size:1.4rem}
+}
