@@ -10,8 +10,8 @@ const CATS = {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ENTRIES = [];
-const TICKER = "Born to die";
-const TICKER_SEP = "   ///   ";
+const TICKER = "The journey begins in 'About Me' ";
+const TICKER_SEP = "   //   ";
 
 const FLOWER = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#050401"/><g fill="#FC5130">${[0,45,90,135].map(a=>`<ellipse cx="100" cy="100" rx="14" ry="48" transform="rotate(${a} 100 100)"/>`).join('')}</g><circle cx="100" cy="100" r="9" fill="#FFFAFF"/></svg>`;
 const SHAPE = `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="#050401"/><circle cx="62" cy="38" r="12" fill="#FC5130"/></svg>`;
