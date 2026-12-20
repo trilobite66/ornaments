@@ -1,5 +1,5 @@
 const CATS = {
-  people:{t:'People',b:'Faces, friends, and the people worth remembering.'},
+  people:{t:'People',b:'In search of people!!! Coming soon!!'},
   music:{t:'Music',b:'Records for particular hours, rooms, and moods.'},
   film:{t:'Film',b:'Films I kept thinking about long after the credits.'},
   books:{t:'Books',b:'Underlined passages, dog-eared pages, and books I\'d lend you.'},
