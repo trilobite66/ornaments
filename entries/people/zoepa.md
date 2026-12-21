@@ -72,5 +72,5 @@ And I hope the notes in them are still there.
 
 
 **Catch Zoepa on his:**\
-[Blog](https://www.kzoeps.com/).\
+[Blog](https://www.kzoeps.com/)\
 [Instagram](https://www.instagram.com/kzoeps/?utm_source=ig_web_button_share_sheet)
