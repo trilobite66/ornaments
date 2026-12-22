@@ -1,7 +1,7 @@
 const CATS = {
   people:{t:'People',b:'People and their stories'},
   music:{t:'Music',b:'Records for particular hours, rooms, and moods.'},
-  film:{t:'Film',b:'Films I kept thinking about long after the credits.'},
+  cinema:{t:'Cinema',b:'Films and shows I kept thinking about long after the credits.'},
   books:{t:'Books',b:'Underlined passages, dog-eared pages, and books I\'d lend you.'},
   photos:{t:'Photos',b:'A digital album of rooms, walks, and the light in between.'},
   thoughts:{t:'Thoughts',b:'Notes from ordinary days, plus a few things I\'m still figuring out.'},
@@ -44,6 +44,7 @@ function render(){
   if (a==='entry'){
     const e = ENTRIES.find(x=>x.slug===b);
     view.innerHTML = e ? `<article><p class="mono">${esc(e.meta||'')} ${esc(e.date||'')}</p><h2>${esc(e.title)}</h2>${e.image?`<img src="${esc(e.image)}" alt="">`:''}${md(e.body)}</article>` : '<p>Entry not found.</p>';
+    if (e) trackView(b);
   } else if (CATS[a]){
     const list = ENTRIES.filter(e=>e.category===a);
     let body = '';
@@ -129,3 +130,10 @@ document.addEventListener('submit', async e => {
   if (!r.ok) { msg.textContent = 'Could not post. Try again in a moment.'; return; }
   loadComments(key);
 });
+async function trackView(slug){
+  const api = API(); if (!api || sessionStorage['v:' + slug]) return;
+  try {
+    const r = await fetch(`${api.u}/rest/v1/rpc/bump_view`, {method:'POST', headers:api.h, body:JSON.stringify({p:'entry/' + slug})});
+    if (r.ok) sessionStorage['v:' + slug] = '1';
+  } catch {}
+}
