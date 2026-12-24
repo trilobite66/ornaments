@@ -10,7 +10,7 @@ const CATS = {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let ENTRIES = [];
-const TICKER = "People out now!! ";
+const TICKER = "one must imagine sisyphus happy";
 const TICKER_SEP = "   //   ";
 
 const FLOWER = `<svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="#050401"/><g fill="#FC5130">${[0,45,90,135].map(a=>`<ellipse cx="100" cy="100" rx="14" ry="48" transform="rotate(${a} 100 100)"/>`).join('')}</g><circle cx="100" cy="100" r="9" fill="#FFFAFF"/></svg>`;
