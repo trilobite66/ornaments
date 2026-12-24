@@ -24,5 +24,5 @@ The magic is in the shift. When you’re in it with someone, Toen Ga plays like 
 
 That’s why Toen Ga earns its place on Ornaments. Massive love to everyone who made it. Also, Ayejamp actually agreed to write something for Ornaments. Stay tuned guys, because that one is going to be epic. Merry Christmas chicos.
 
-**Listen to toenga on**
+**Listen to Toen Ga on**
 [Spotify](https://open.spotify.com/track/0vXKtv5UwPD1htsIFqGJmi?si=982fb6b8cada4fee)
