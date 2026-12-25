@@ -1,7 +1,7 @@
 ---
-title: A Shit Ton of ME
+title: The Art of Curating a Persona by Not Studying
 date: 2026-12-25
-meta: Local IT guy avoids studying and calls it a personality.
+meta: A Shit Ton of Me
 desc: An unedited yap session about nothing in particular, unfortunately starring me.
 tone: grey
 image: images/shitton.jpg
