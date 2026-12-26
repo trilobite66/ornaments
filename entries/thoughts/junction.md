@@ -25,6 +25,6 @@ So five things that I'm grateful today\
 2/ I am grateful that I get the liberty of being alone for a month with my thoughts.\
 3/ I'm grateful for Norbugang Bakery for making muffins this yummy.\
 4/ I'm grateful to Ata Ugyen for supporting my website.\
-5/ Most importantly, I'm grateful that Ata Ugyen has stoped picking Nana in ML, we used to be so miserable back then, our winrates have drastically increased dadi. I'm sure ata Drakpa, ata JTN, acho Sangay, ata Dorji, Ata Choejay and Thinley feel the same now that someone's not playing Nana as an exp laner and a Roamer.
+5/ Most importantly, I'm grateful that Ata Ugyen has stopped picking Nana in ML, we used to be so miserable back then, our winrates have drastically increased dadi. I'm sure ata Drakpa, ata JTN, acho Sangay, ata Dorji, Ata Choejay and Thinley feel the same now that someone's not playing Nana as an exp laner and a Roamer.
 
 Yup, humour really is my fall-back mechanism. I make jokes when I feel lost for words. After this I made plans with Zangs, so that's it for the day I guess. No flashy posters on social media for this post. Visit your nearest bookstore and buy a book, it's worth it. Visit the Junction bookstore. Thought of making my high school and middle school friends write on People, english is limited lo. lol. Do people even find my jokes funny?
