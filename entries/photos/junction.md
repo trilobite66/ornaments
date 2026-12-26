@@ -4,6 +4,7 @@ date: 2026-12-26
 meta: Junction Bookstore
 desc: Featuring a hermit, White Nights, The Celestine Prophecy, Norbugang muffins, Ata Ugyen, new domain and a public service announcement about Game of Thrones.  
 tone: grey
+album: Thimphu's happy winds
 image: images/junction.jpg
 ---
 So as I've mentioned in my previous entry, today I went to the Junction bookstore. I woke up around 9, my dad left for Punakha at around 10AM (he came to drop me at Thimphu). So you know how living alone goes, you have the whole space for yourself, you're free to do whatever you want. So I packed my things and went to buy some books. I have never been near the Pelkhil school gi campus, so the walk there was surprisingly pleasant and peaceful. The bookstore gi location was amazing. It was somewhere not too far from the City, there wasn't traffic gi noise either, it's far from the ruckus but not too far from the people. The store itself was very cozy, the interiors were wood gi, the green signboard on the wooden walls looked classy and premium. I loved the interior decors tshu. They had a very cosy, rustic theme going on with the typewriters, shelves and the couches, almost felt like I was in a Ghibli gi movie.
