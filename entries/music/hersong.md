@@ -104,7 +104,7 @@ Yeah, they're making us crazy\
 Don't give up on me, baby
 
 
-That's the song. My favorite part of this song would prolly be the verse below, but for my case, it was The 1975 instead of Blink182. I can't listen to The 1975 anymore, their shit hurts me in my soul.
+That's the song. 
 
 **My favorite verse:**
 
@@ -118,3 +118,4 @@ I wish I hated you, I used to have someone at\
 Now it just rings and I\
 Don't get nothing at all where you at girl?
 
+But for my case, it was The 1975 instead of Blink182. Now I can't listen to The 1975 anymore, their shit hurts me in my soul. Big day tomorrow!!
