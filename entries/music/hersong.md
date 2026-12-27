@@ -116,5 +116,5 @@ Now I just turn it off when it comes on\
 I wish I hated you, I used to have someone at\
 3am that I could call\
 Now it just rings and I\
-Don't get nothing at all where you at girl?\
+Don't get nothing at all where you at girl?
 
