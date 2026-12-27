@@ -104,7 +104,9 @@ Yeah, they're making us crazy\
 Don't give up on me, baby
 
 
-That's the song. My favorite part of this song would prolly be the verse below, but for me, instead of blink-182 (I like blink-182) it's prolly The 1975 ( I can't listen to The 1975 anymore):
+That's the song. My favorite part of this song would prolly be the verse below, but for my case, it was The 1975 and I can't listen to The 1975 anymore,  it hurts me in my soul.
+
+**My favorite verse:**
 
 I admit it, I fucked up and I lied\
 But this is true i don't know what home is\
