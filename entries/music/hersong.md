@@ -1,6 +1,6 @@
 ---
 title: Her Song
-date: 2026-12-24
+date: 2026-12-25
 meta: MGK
 desc: My favorite song
 tone: blue
@@ -10,8 +10,11 @@ I didn't know what to talk about dari so thought I might talk about Mgk's Her So
 
 Prime MGK gi prime lyricism, I think most of you know this song, the song ain't on Spotify, so y'all can listen to it it on youtube. It's from mgk gi EST 4 Life. I know this song bar for bar, might do this song if I ever go to a karaoke lol. Have been listening to it for a decade. 
 
-I usually don't like listening to a song loklokchi, but Her Song is not just any song. Used to listen to it because I liked the sample. It samples The Script's For the First Time. But these days, I've been feeling the lyrics in my bone. I've been finding the song more and more relatable, with each play. It gets harder and harder to listen with each repeat. So thought I might share it with y'all and make y'all feel a bit of what I've been feeling most of the times the last couple of months. I don't want anyone's sympathy daru, I'm just sharing it cause I like the song. Feel free to play this song and read the lyrics I've pasted below:
+I usually don't like listening to a song loklokchi, but Her Song is not just any song. Used to listen to it because I liked the sample. It samples The Script's For the First Time. But these days, I've been feeling the lyrics in my bone. I've been finding the song more and more relatable, with each play. It gets harder and harder to listen with each repeat. So thought I might share it with y'all and make y'all feel a bit of what I've been feeling most of the times the last couple of months. I don't want anyone's sympathy daru, I'm just sharing it cause I like the song. Feel free to play this song:
 
+https://youtu.be/rxbnqREy684
+
+I've pasted the lyrics below:
 
 **Her song**
 
