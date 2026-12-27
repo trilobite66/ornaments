@@ -2,7 +2,7 @@
 title: Her Song
 date: 2026-12-27
 meta: MGK
-desc: My favorite song
+desc: For a song I’ve known for a decade, it’s strange how it only just started feeling like it was written for me.
 tone: blue
 image: images/hersong.jpg
 ---
