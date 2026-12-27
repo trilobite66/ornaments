@@ -104,7 +104,7 @@ Yeah, they're making us crazy\
 Don't give up on me, baby
 
 
-That's the song. My favorite part of this song would prolly be the verse below, but for my case, it was The 1975 and I can't listen to The 1975 anymore,  it hurts me in my soul.
+That's the song. My favorite part of this song would prolly be the verse below, but for my case, it was The 1975 instead of Blink182. I can't listen to The 1975 anymore, their shit hurts me in my soul.
 
 **My favorite verse:**
 
