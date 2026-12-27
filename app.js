@@ -24,6 +24,8 @@ function md(src){
   return src.split(/\n\s*\n/).filter(Boolean).map(b=>{
     b = b.trim();
     // a trailing \ or two trailing spaces are just line-break markers
+    const yt = b.match(/^(?:https?:\/\/)?(?:www\.|m\.)?(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})\S*$/);
+    if (yt) return `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="YouTube video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
     const lines = b.split('\n').map(l => l.replace(/\\\s*$/,'').replace(/ {2,}$/,''));
     if (lines.every(l=>l.startsWith('>'))) return `<blockquote>${lines.map(l=>inline(l.replace(/^>\s?/,''))).join('<br>')}</blockquote>`;
     if (lines.every(l=>/^[-*] /.test(l))) return `<ul>${lines.map(l=>`<li>${inline(l.slice(2))}</li>`).join('')}</ul>`;
