@@ -4,7 +4,7 @@ date: 2026-12-24
 meta: MGK
 desc: My favorite song
 tone: blue
-image: images/toenga.jpg
+image: images/hersong.jpg
 ---
 I didn't know what to talk about dari so thought I might talk about Mgk's Her Song. Watched a sad show chi, so thought I might write sth depressing. If I have to explain why I like this song, this post will become shubaera depressing, so I will only write about it brief bae. I can write a shitload of things about why this song hits like it does, even after all this time. So lemme just share the lyrics here and y'all can interpret why this song is my favorite song. 
 
