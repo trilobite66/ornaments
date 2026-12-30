@@ -1,6 +1,6 @@
 ---
 title: Paper & Ashes
-date: 2026-12-31
+date: 2026-12-30
 meta: Why writing still feels safer than talking.
 desc: Handwritten love letters, ghostwritten confessions, late-night rereads, and a New Year's Eve goodbye.
 tone: grey
