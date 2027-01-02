@@ -1,6 +1,6 @@
 ---
 title: IT'S ALL FADING TO BLACK
-date: 2026-01-02
+date: 2027-01-02
 meta: XXXTENTACION ft.blink-182
 desc: The final act, For the things fire makes colourless.
 tone: blue
